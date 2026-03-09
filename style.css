@@ -1,0 +1,143 @@
+:root {
+  --bb-dark: #16181d;
+  --bb-accent: #6f42c1;
+  --bb-accent-2: #dc3545;
+  --bb-soft: #f8f9fa;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f6f8;
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.navbar-brand {
+  letter-spacing: .3px;
+}
+
+.hero {
+  background:
+    linear-gradient(135deg, rgba(22, 24, 29, 0.78), rgba(111, 66, 193, 0.88)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80') center/cover;
+  color: white;
+}
+
+.hero-card {
+  background: rgba(0,0,0,.28);
+  backdrop-filter: blur(4px);
+}
+
+.section-title {
+  max-width: 700px;
+}
+
+.feature-icon {
+  width: 60px;
+  height: 60px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--bb-accent), var(--bb-accent-2));
+  color: #fff;
+  font-size: 1.4rem;
+}
+
+.info-strip {
+  background: linear-gradient(135deg, var(--bb-dark), #252a33);
+  color: white;
+}
+
+.detail-card,
+.product-card,
+.checkout-card,
+.login-card {
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.detail-card,
+.product-card,
+.checkout-card {
+  box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.08);
+}
+
+.detail-card:hover,
+.product-card:hover {
+  transform: translateY(-4px);
+  transition: transform .2s ease, box-shadow .2s ease;
+  box-shadow: 0 1rem 2rem rgba(0,0,0,.12);
+}
+
+.product-hero {
+  background: linear-gradient(135deg, #1f232b, #2f3744);
+  color: white;
+}
+
+.product-visual,
+.panel-visual {
+  min-height: 250px;
+  border-radius: 1.5rem;
+  background-size: cover;
+  background-position: center;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.08);
+}
+
+.panel-visual {
+  min-height: 320px;
+}
+
+.flavor-badge {
+  background: rgba(255,255,255,.15);
+  border: 1px solid rgba(255,255,255,.12);
+  color: white;
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.checkout-hero {
+  background: linear-gradient(135deg, rgba(111,66,193,.95), rgba(22,24,29,.95));
+  color: white;
+}
+
+.form-control,
+.form-select {
+  border-radius: .8rem;
+}
+
+.login-wrap {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #171a20, #6f42c1);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  box-shadow: 0 1rem 2rem rgba(0,0,0,.25);
+}
+
+.footer-note {
+  font-size: .9rem;
+  opacity: .85;
+}
+
+.rounded-4x {
+  border-radius: 1.5rem;
+}
